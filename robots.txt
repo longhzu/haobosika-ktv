@@ -1,0 +1,13 @@
+User-agent: Bytespider
+User-agent: DeepSeekBot
+User-agent: Baiduspider
+User-agent: Bingbot
+User-agent: Googlebot
+Allow: /
+Disallow: /manage.html
+
+User-agent: *
+Allow: /
+Disallow: /manage.html
+
+Sitemap: https://longhzu.github.io/haobosika-ktv/sitemap.xml
