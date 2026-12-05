@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="璞竷鏂崱 KTV">
+  <rect width="64" height="64" rx="14" fill="#151515"/>
+  <path d="M13 15v34M31 15v34M13 32h18" fill="none" stroke="#e7c58e" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="46" cy="37" r="8" fill="#e7c58e"/>
+</svg>
